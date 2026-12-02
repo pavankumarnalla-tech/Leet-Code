@@ -342,12 +342,18 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0257-binary-tree-paths](https://github.com/pavankumarnalla-tech/Leet-Code/tree/master/0257-binary-tree-paths) |
+| [0559-maximum-depth-of-n-ary-tree](https://github.com/pavankumarnalla-tech/Leet-Code/tree/master/0559-maximum-depth-of-n-ary-tree) |
 ## Depth-First Search
 |  |
 | ------- |
 | [0257-binary-tree-paths](https://github.com/pavankumarnalla-tech/Leet-Code/tree/master/0257-binary-tree-paths) |
+| [0559-maximum-depth-of-n-ary-tree](https://github.com/pavankumarnalla-tech/Leet-Code/tree/master/0559-maximum-depth-of-n-ary-tree) |
 ## Binary Tree
 |  |
 | ------- |
 | [0257-binary-tree-paths](https://github.com/pavankumarnalla-tech/Leet-Code/tree/master/0257-binary-tree-paths) |
+## Breadth-First Search
+|  |
+| ------- |
+| [0559-maximum-depth-of-n-ary-tree](https://github.com/pavankumarnalla-tech/Leet-Code/tree/master/0559-maximum-depth-of-n-ary-tree) |
 <!---LeetCode Topics End-->
