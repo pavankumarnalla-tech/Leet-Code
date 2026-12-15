@@ -58,6 +58,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0168-excel-sheet-column-title](https://github.com/pavankumarnalla-tech/Leet-Code/tree/master/0168-excel-sheet-column-title) |
 | [0171-excel-sheet-column-number](https://github.com/pavankumarnalla-tech/Leet-Code/tree/master/0171-excel-sheet-column-number) |
 | [0189-rotate-array](https://github.com/pavankumarnalla-tech/Leet-Code/tree/master/0189-rotate-array) |
+| [0258-add-digits](https://github.com/pavankumarnalla-tech/Leet-Code/tree/master/0258-add-digits) |
 | [0405-convert-a-number-to-hexadecimal](https://github.com/pavankumarnalla-tech/Leet-Code/tree/master/0405-convert-a-number-to-hexadecimal) |
 | [0412-fizz-buzz](https://github.com/pavankumarnalla-tech/Leet-Code/tree/master/0412-fizz-buzz) |
 | [0415-add-strings](https://github.com/pavankumarnalla-tech/Leet-Code/tree/master/0415-add-strings) |
@@ -154,6 +155,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0054-spiral-matrix](https://github.com/pavankumarnalla-tech/Leet-Code/tree/master/0054-spiral-matrix) |
 | [0067-add-binary](https://github.com/pavankumarnalla-tech/Leet-Code/tree/master/0067-add-binary) |
+| [0258-add-digits](https://github.com/pavankumarnalla-tech/Leet-Code/tree/master/0258-add-digits) |
 | [0412-fizz-buzz](https://github.com/pavankumarnalla-tech/Leet-Code/tree/master/0412-fizz-buzz) |
 | [0415-add-strings](https://github.com/pavankumarnalla-tech/Leet-Code/tree/master/0415-add-strings) |
 | [2149-rearrange-array-elements-by-sign](https://github.com/pavankumarnalla-tech/Leet-Code/tree/master/2149-rearrange-array-elements-by-sign) |
@@ -361,4 +363,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0559-maximum-depth-of-n-ary-tree](https://github.com/pavankumarnalla-tech/Leet-Code/tree/master/0559-maximum-depth-of-n-ary-tree) |
+## Number Theory
+|  |
+| ------- |
+| [0258-add-digits](https://github.com/pavankumarnalla-tech/Leet-Code/tree/master/0258-add-digits) |
 <!---LeetCode Topics End-->
