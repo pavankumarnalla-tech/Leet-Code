@@ -41,6 +41,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0875-koko-eating-bananas](https://github.com/pavankumarnalla-tech/Leet-Code/tree/master/0875-koko-eating-bananas) |
 | [1011-capacity-to-ship-packages-within-d-days](https://github.com/pavankumarnalla-tech/Leet-Code/tree/master/1011-capacity-to-ship-packages-within-d-days) |
 | [1160-find-words-that-can-be-formed-by-characters](https://github.com/pavankumarnalla-tech/Leet-Code/tree/master/1160-find-words-that-can-be-formed-by-characters) |
+| [1283-find-the-smallest-divisor-given-a-threshold](https://github.com/pavankumarnalla-tech/Leet-Code/tree/master/1283-find-the-smallest-divisor-given-a-threshold) |
 | [1539-kth-missing-positive-number](https://github.com/pavankumarnalla-tech/Leet-Code/tree/master/1539-kth-missing-positive-number) |
 | [1901-find-a-peak-element-ii](https://github.com/pavankumarnalla-tech/Leet-Code/tree/master/1901-find-a-peak-element-ii) |
 | [2149-rearrange-array-elements-by-sign](https://github.com/pavankumarnalla-tech/Leet-Code/tree/master/2149-rearrange-array-elements-by-sign) |
@@ -208,6 +209,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0704-binary-search](https://github.com/pavankumarnalla-tech/Leet-Code/tree/master/0704-binary-search) |
 | [0875-koko-eating-bananas](https://github.com/pavankumarnalla-tech/Leet-Code/tree/master/0875-koko-eating-bananas) |
 | [1011-capacity-to-ship-packages-within-d-days](https://github.com/pavankumarnalla-tech/Leet-Code/tree/master/1011-capacity-to-ship-packages-within-d-days) |
+| [1283-find-the-smallest-divisor-given-a-threshold](https://github.com/pavankumarnalla-tech/Leet-Code/tree/master/1283-find-the-smallest-divisor-given-a-threshold) |
 | [1539-kth-missing-positive-number](https://github.com/pavankumarnalla-tech/Leet-Code/tree/master/1539-kth-missing-positive-number) |
 | [1901-find-a-peak-element-ii](https://github.com/pavankumarnalla-tech/Leet-Code/tree/master/1901-find-a-peak-element-ii) |
 ## Binary Indexed Tree
